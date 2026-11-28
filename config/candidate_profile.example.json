@@ -1,0 +1,82 @@
+{
+  "full_name": "Jane Doe",
+  "date_of_birth": "1998-04-15",
+  "nationality": "International Applicant",
+  "location": "Remote / Global",
+  "email": "jane.doe@example.com",
+  "phone": "+1 555-010-9999",
+  "linkedin": "https://linkedin.com/in/your-profile",
+  "github": "https://github.com/your-username",
+  "highest_degree": "M.Sc. in Computer Science / Information Technology",
+  "qualifications": [
+    {
+      "degree": "Master of Science (M.Sc.)",
+      "field": "Computer Science / Information Technology",
+      "institution": "Example State University",
+      "location": "City, Country",
+      "award_date": "2026-06",
+      "matric_number": "MSC-2026-001",
+      "cgpa": "4.50 / 5.00 (Distinction)",
+      "classification": "Distinction / First-Class Postgraduate Standing",
+      "key_courses": [
+        "Machine Learning & Artificial Intelligence",
+        "Distributed Systems & Cloud Computing",
+        "Computational Research Methods",
+        "Human-Computer Interaction"
+      ],
+      "thesis_title": "Scalable Machine Learning Operations (MLOps) and Drift Detection in Edge Computing Environments",
+      "thesis_summary": "Master's thesis investigating automated model monitoring, drift detection, and resource-constrained inference across distributed edge-cloud pipelines.",
+      "evidence_files": [
+        "my-credentials/msc/thesis.pdf",
+        "my-credentials/msc/transcript.pdf"
+      ]
+    },
+    {
+      "degree": "Bachelor of Science (B.Sc.)",
+      "field": "Computer Science",
+      "institution": "Example University of Technology",
+      "location": "City, Country",
+      "award_date": "2022-07",
+      "matric_number": "BSC-2022-001",
+      "cgpa": "3.70 / 5.00",
+      "classification": "Honours",
+      "key_courses": [
+        "Data Structures & Algorithms",
+        "Operating Systems",
+        "Software Engineering",
+        "Computer Networks"
+      ],
+      "evidence_files": [
+        "my-credentials/bsc/transcript.pdf",
+        "my-credentials/bsc/degree_certificate.pdf"
+      ]
+    }
+  ],
+  "research_interests": [
+    "Machine Learning Operations (MLOps) & Continuous Training Pipelines",
+    "Edge AI, TinyML & Resource-Constrained IoT Systems",
+    "Data & Concept Drift Detection",
+    "Smart Agriculture & Cyber-Physical Systems",
+    "Distributed Systems & Cloud-Edge Continuum",
+    "Human-Computer Interaction (HCI) & Software Engineering"
+  ],
+  "technical_skills": [
+    "ML & Cloud AI: Python, PyTorch, TensorFlow Lite Micro, Vertex AI, Kubeflow",
+    "Edge & Embedded IoT: ESP32, Embedded C/C++, Sensor Telemetry",
+    "Software Engineering: Go, TypeScript, REST APIs, Docker, Linux, Git"
+  ],
+  "work_experience": [
+    "Research / Software Engineer (2023–Present): Designed and documented production APIs, ML data pipelines, and developer tooling."
+  ],
+  "notable_projects": [
+    "M.Sc. Thesis Project: Autonomous Drift Detection & Remediation Pipeline for Edge AI Systems."
+  ],
+  "academic_strengths": [
+    "Strong postgraduate academic standing (M.Sc. Distinction) with a quantitative research thesis.",
+    "Hands-on experience combining machine learning systems, edge/IoT computing, and software engineering."
+  ],
+  "strategic_notes": [
+    "Place your actual academic transcripts, degree certificates, thesis PDF, and CV inside the /my-credentials directory, or customize config/candidate_profile.example.json.",
+    "Run the analyze_credentials tool (or `go run ./cmd/pipeline`) to scan /my-credentials and generate data/candidate_profile.json."
+  ]
+}
