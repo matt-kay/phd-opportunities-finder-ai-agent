@@ -1,0 +1,54 @@
+{
+  "keywords": [
+    "Machine Learning",
+    "MLOps",
+    "Edge AI",
+    "Computer Science",
+    "Information Technology",
+    "Smart Agriculture",
+    "Distributed Systems",
+    "Human-Computer Interaction"
+  ],
+  "research_areas": [
+    "Computer Science",
+    "Information Technology",
+    "Artificial Intelligence \u0026 MLOps",
+    "Edge Computing \u0026 IoT / TinyML",
+    "Smart Agriculture \u0026 Cyber-Physical Systems",
+    "Human-Computer Interaction \u0026 Software Engineering",
+    "Cloud Security \u0026 Distributed Systems"
+  ],
+  "target_countries": [
+    "Germany",
+    "UK",
+    "Netherlands",
+    "Sweden",
+    "Norway",
+    "Finland",
+    "Switzerland",
+    "Belgium",
+    "Canada",
+    "Australia",
+    "Europe",
+    "Global"
+  ],
+  "funding_types": [
+    "Fully Funded",
+    "Salaried PhD Position",
+    "Full Tuition + Stipend",
+    "Fellowship"
+  ],
+  "degree_level": "PhD / Doctoral",
+  "only_open_deadlines": true,
+  "min_deadline_days": 0,
+  "max_results_per_source": 15,
+  "sources": [
+    "findaphd",
+    "scholarshipdb",
+    "euraxess",
+    "daad",
+    "curated_global"
+  ],
+  "excel_output_path": "output/phd_scholarships.xlsx",
+  "updated_at": "2026-11-29T16:38:19+01:00"
+}
